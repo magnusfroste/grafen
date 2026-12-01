@@ -103,6 +103,8 @@ button {
   display: flex;
   align-items: center;
   gap: 12px;
+  /* Kottens horn: 80 x 80 px uppe till vanster ska vara tomt */
+  padding-left: calc(88px + env(safe-area-inset-left));
 }
 
 .tile {
