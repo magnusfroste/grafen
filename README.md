@@ -1,12 +1,31 @@
 # Grafen
 
-Ett snabbt graffönster för gymnasiet – ett lättviktigt alternativ till GeoGebra när du bara
-behöver plotta, zooma och läsa av. Fungerar med fingrarna på iPad, med mus på datorn och i
-mobilen. Ingen inloggning, inga kakor, inga nätverksanrop.
-
-**Spela:** https://grafen.skolappar.org · En del av [Skolappar](https://www.skolappar.org) – pedagogiska appar av föräldrar · öppen källkod (MIT)
+Skriv en funktion och se grafen direkt. Panorera, zooma, läs av värden och hitta nollställen och skärningspunkter.
 
 ![Grafen](public/kort.png)
+
+**Spela:** https://grafen.skolappar.org · **På Skolappar:** [skolappar.org/app/grafen](https://www.skolappar.org/app/grafen) · öppen källkod (MIT)
+
+## Om appen
+
+Grafen är ett ritytor-verktyg för gymnasiematematiken. Skriv en funktion – till exempel 2x^2-8 eller 3(x+1) – och grafen ritas direkt. Du kan ha upp till tre funktioner samtidigt och slå av och på dem.
+
+Dra för att flytta, nyp eller scrolla för att zooma, och tryck i grafen för att läsa av en punkt med funktionens värde. Verktyget räknar ut nollställen och skärningspunkter inom det synliga intervallet, och en tabell visar värden för jämna steg.
+
+Uttrycken tolkas lokalt i webbläsaren: komma eller punkt som decimaltecken, pi, e, ln, log, sqrt, sin, cos och tan. Felaktig inmatning ger en tydlig svensk förklaring i stället för en krasch.
+
+Gratis, ingen inloggning, inga kakor. Fungerar på iPad, dator och mobil.
+
+## Läroplanen
+
+Grafen följer Lgr22 och tränar det här centrala innehållet:
+
+- **Matematik, åk 7–9 – Samband och förändring:** Räta linjens ekvation och förändringstakt. Användning av räta linjens ekvation för att beskriva samband. (MA.7-9.5.4)
+- **Matematik, åk 7–9 – Samband och förändring:** Funktioner och hur de används för att beskriva samband och förändring samt undersöka förändringstakt. Hur funktioner uttrycks i form av grafer, tabeller och funktionsuttryck. (MA.7-9.5.5)
+
+## Om Skolappar
+
+Grafen är en av apparna på [Skolappar](https://www.skolappar.org) – enkla pedagogiska appar som föräldrar bygger för att göra lärande tillgängligt för alla barn. Apparna följer svensk läroplan (Lgr22), är gratis att använda och är öppen källkod. Grafen körs på [Shipholm](https://shipholm.com), som driftar appar på servrar i EU.
 
 ## Vad du kan göra
 
@@ -89,35 +108,12 @@ src/
 scripts/selftest.mjs   självtest utan webbläsare
 ```
 
+## Bygg en egen app
+
+Koppla din AI-agent (Claude, ChatGPT, Cursor med flera) till `https://www.skolappar.org/mcp`. Agenten får byggguiden, färdiga startmallar, maskoten Kotten och kontrollerna, och den skickar in den färdiga appen för granskning.
+
+Appen kan publiceras var som helst med en publik https-adress. [Shipholm](https://shipholm.com) är gjort för det: agenten publicerar i ett steg, varje push till `main` blir en ny version och appen körs i Europa.
+
 ## Licens
 
-MIT – se [LICENSE](LICENSE).
-
-## Play it
-
-**https://grafen.skolappar.org/** – free, no account, works on a tablet, a phone and a computer.
-In the catalogue: https://www.skolappar.org/app/33f12853-017f-4d78-8d00-ebb51dae8be6
-
-> Skriv en funktion och se grafen direkt. Panorera, zooma, läs av värden och hitta nollställen och skärningspunkter.
-
-## About Skolappar
-
-[Skolappar](https://www.skolappar.org) (formerly skolappar.com) is a free catalogue of learning apps for
-children, made by parents who build apps for their own children with their AI agents. The apps are open
-source: free to play, free to share and free to build on.
-
-## Build your own
-
-Connect your AI agent (Claude, ChatGPT, Hermes, Cursor …) to **`https://www.skolappar.org/mcp`**. It gets the
-build guide, ready-made starters, Kotten the mascot and the checks, and it submits the finished app for review.
-
-Publish the app wherever you like:
-
-- **[Shipholm](https://shipholm.com)** is made for it – your agent publishes in one step, a push to `main` is
-  the deploy, it runs in Europe and small apps are free. It also gives the app recorded Swedish voices,
-  pictures in Skolappar's style and AI of its own.
-- **Vercel, Netlify** or any other web host works just as well – Skolappar only needs a public https address.
-
-## License
-
-MIT – free to use, share and change. See [LICENSE](LICENSE).
+Koden är öppen källkod under MIT-licensen – se [LICENSE](LICENSE).
